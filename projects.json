@@ -1,0 +1,39 @@
+[
+  {
+    "id": 1,
+    "title": "Dynamic Image Gallery",
+    "category": "Web Development",
+    "description": "A responsive image gallery with category filtering, lightbox preview, search functionality, and smooth animations.",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "images": [
+      "assets/projects/gallery/project1.png",
+      "assets/projects/gallery/project1.1.png",
+      "assets/projects/gallery/project1.2.png"
+    ],
+    "github": "https://github.com/muhammadkhallifa12/InternGrow_DynamicImageGallery",
+    "live": "https://muhammadkhallifa12.github.io/InternGrow_DynamicImageGallery/",
+    "featured": true
+  },
+  {
+    "id": 2,
+    "title": "Neo Brutalist Calculator",
+    "category": "Web Development",
+    "description": "A modern calculator featuring a Neo Brutalist UI, dark/light themes, keyboard support, calculation history, and responsive design.",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "images": [
+      "assets/projects/calculator/project2.png",
+      "assets/projects/calculator/project2.1.png"
+    ],
+    "github": "https://github.com/muhammadkhallifa12/NeoBrutalist_Calculator",
+    "live": "https://muhammadkhallifa12.github.io/NeoBrutalist_Calculator/",
+    "featured": true
+  }
+]
